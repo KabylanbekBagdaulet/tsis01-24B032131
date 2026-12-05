@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабыланбек Бағдаулет — портфолио</title>
+  <meta name="description" content="Ақпараттық жүйелер студені Кабыланбек Бағдаулеттің портфолиосы: жобалар, білім және байланыс.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Негізгі мазмұнға өту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#intro" aria-label="Kabylanbek Bagdaulet">
+        <svg class="logo-mark" viewBox="0 0 48 48" width="40" height="40" role="img" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="var(--accent)" />
+          <text x="24" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff" font-family="Manrope, sans-serif">KB</text>
+        </svg>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#intro" data-i18n="nav.intro">Басты</a></li>
+          <li><a href="#education" data-i18n="nav.education">Білім</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Пәндер</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Таңдаулы</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Жоспар</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Байланыс</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="true">KK</button>
+          <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" data-testid="theme-toggle" data-i18n-aria="aria.themeToggle" aria-label="Т theme change">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <button type="button" class="menu-toggle" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="aria.menu" aria-label="Мәзір">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path class="bar-open" d="M4 7h16M4 12h16M4 17h16"/>
+            <path class="bar-close" d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-section="intro" id="intro" class="section intro">
+      <div class="container intro-grid">
+        <div class="intro-text reveal">
+          <p class="eyebrow" data-i18n="intro.eyebrow">Сәлеметсіз бе</p>
+          <h1 data-i18n="intro.name">Кабыланбек Бағдаулет</h1>
+          <p class="tagline" data-i18n="intro.tagline">Ақпараттық жүйелер студені, болашақ backend-әзірлеуші</p>
+          <p data-i18n="intro.about">Мен Қазақстандағы KBTU-де Ақпараттық жүйелер мамандығын оқимын. Оқу үстінде сервер жағындағы әзірлеуге және web пен мобильді қосымшаларға назар аударамын. Бос уақытымда волейбол, футбол және шахмат ойнаймын.</p>
+          <div class="intro-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="intro.ctaProjects">Жобаларым</a>
+            <a class="btn btn-ghost" href="https://github.com/KabylanbekBagdaulet" target="_blank" rel="noopener noreferrer" data-i18n="intro.ctaGithub">GitHub</a>
+          </div>
+        </div>
+        <div class="intro-avatar reveal" aria-hidden="false">
+          <svg viewBox="0 0 200 200" width="180" height="180" role="img" data-i18n-alt="alt.avatar" aria-label="KB атауы бар аватар" focusable="false">
+            <circle cx="100" cy="100" r="98" fill="var(--accent-soft)"/>
+            <circle cx="100" cy="100" r="78" fill="var(--accent)"/>
+            <text x="100" y="118" text-anchor="middle" font-size="56" font-weight="800" fill="#ffffff" font-family="Manrope, sans-serif">KB</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="education" id="education" class="section">
+      <div class="container">
+        <h2 data-i18n="education.title">Білім</h2>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <h3 data-i18n="education.kbtuTitle">Қазақ-Британ техникалық университеті (KBTU)</h3>
+              <p class="timeline-meta" data-i18n="education.kbtuMeta">Ақпараттық жүйелер, 3-курс</p>
+              <p data-i18n="education.kbtuText">Қазіргі таңда Алматы қаласында Ақпараттық жүйелер мамандығында оқимын.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <h3 data-i18n="education.schoolTitle">Қойшыбек мектебі</h3>
+              <p class="timeline-meta" data-i18n="education.schoolMeta">Алматы, Қазақстан</p>
+              <p data-i18n="education.schoolText">Мұнда мен жаратылыстану-математика бағытына негіз болған білім алдым.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section data-section="subjects" id="subjects" class="section">
+      <div class="container">
+        <h2 data-i18n="subjects.title">Пәндер</h2>
+        <p class="section-lead" data-i18n="subjects.lead">Университетте оқып өткен және қазір оқитын пәндерім.</p>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3 data-i18n="subjects.networks.title">Компьютерлік желілер</h3>
+            <p data-i18n="subjects.networks.text">Желінің жұмыс істеу принциптерін, TCP/IP хаттамаларын және деректерді жіберу механизмдерін оқыдым.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="subjects.oop.title">Объектіге бағытталған программалау</h3>
+            <p data-i18n="subjects.oop.text">Кластар, мұрагерлік және полиморфизм сияқты принциптерді практикалық тапсырмаларда қолдандым.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="subjects.web.title">Web-әзірлеу</h3>
+            <p data-i18n="subjects.web.text">HTML, CSS және JavaScript негіздерін оқып, өз жобаларыма қолданып көрдім.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="subjects.ml.title">Машиналық оқытуға кіріспе</h3>
+            <p data-i18n="subjects.ml.text">Қарапайым модельдерді құруды және деректермен жұмыс істеуді бастапқы деңгейде меңгердім.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="subjects.se.title">Бағдарламалық жасақтама инженериясы</h3>
+            <p data-i18n="subjects.se.text">Жобаны жоспарлау, кодты шолу және команда мен бірге жұмыс істеу тәжірибесін алдым.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="subjects.android.title">Android әзірлеу</h3>
+            <p data-i18n="subjects.android.text">Kotlin тілінде мобильді қосымшалар жасауды және интерфейсті құруды үйрендім.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="activities" id="activities" class="section">
+      <div class="container">
+        <h2 data-i18n="activities.title">Серіктестік және жетістіктер</h2>
+
+        <h3 class="subhead" data-i18n="activities.hobbiesTitle">Серіктестік</h3>
+        <div class="card-grid card-grid-3">
+          <article class="card icon-card reveal">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+            <h4 data-i18n="activities.hobbyVolleyball">Волейбол</h4>
+            <p data-i18n="activities.hobbyVolleyballText">Университет командаңда ойнаймын және өзімді командада жұмыс істеуге үйретемін.</p>
+          </article>
+          <article class="card icon-card reveal">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" transform="rotate(45 12 12)"/><path d="M2 12h20" transform="rotate(45 12 12)"/></svg>
+            <h4 data-i18n="activities.hobbyFootball">Футбол</h4>
+            <p data-i18n="activities.hobbyFootballText">Алаңда уақыт өткізіп, белсенді өмір салтын ұстанамын.</p>
+          </article>
+          <article class="card icon-card reveal">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M6 20l2-12h8l2 12"/><path d="M9 8V4M15 8V4"/><circle cx="9" cy="4" r="1"/><circle cx="15" cy="4" r="1"/><circle cx="12" cy="8" r="1"/></svg>
+            <h4 data-i18n="activities.hobbyChess">Шахмат</h4>
+            <p data-i18n="activities.hobbyChessText">Стратегиялық ойлау мен шешім қабылдау жаттығуы үшін ойнаймын.</p>
+          </article>
+        </div>
+
+        <h3 class="subhead" data-i18n="activities.achievementsTitle">Жетістіктер</h3>
+        <div class="card-grid card-grid-2">
+          <article class="card icon-card reveal">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+            <h4 data-i18n="activities.achMath">Мектепаралық математика олимпиадасы — 1-орын</h4>
+            <p data-i18n="activities.achMathText">Мектеп кезінде мектепаралық математика олимпиадасында бірінші орынды алдым.</p>
+          </article>
+          <article class="card icon-card reveal">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M8.2 13 6 22l6-3.5L18 22l-2.2-9"/></svg>
+            <h4 data-i18n="activities.achVolleyball">Облыстық волейбол жарысы — 2-орын</h4>
+            <p data-i18n="activities.achVolleyballText">Команда құрамында облыстық волейбол жарысында екінші орынды иелендім.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="projects" id="projects" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="projects.title">Жобалар</h2>
+        <p class="section-lead" data-i18n="projects.lead">Оқу және бос уақыт жобаларым.</p>
+        <div class="card-grid">
+          <article class="card project-card reveal">
+            <h3>QuickHabit</h3>
+            <p data-i18n="projects.quickhabit.text">Әдеттерді қалыптастыруға көмектесетін Android қосымшасы.</p>
+            <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> Kotlin, Jetpack Compose</p>
+          </article>
+          <article class="card project-card reveal">
+            <h3>DateApp</h3>
+            <p data-i18n="projects.dateapp.text">Frontend Angular және backend Django арқылы жасалған web-қосымша (командалық жоба).</p>
+            <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> Angular, Django</p>
+          </article>
+          <article class="card project-card reveal">
+            <h3>Heart Disease Classification</h3>
+            <p data-i18n="projects.heart.text">Жүрек ауруын болжауға арналған машиналық оқыту моделі (командалық жоба).</p>
+            <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> Python</p>
+          </article>
+          <article class="card project-card reveal">
+            <h3>Exit</h3>
+            <p data-i18n="projects.exit.text">Бірінші жақтық қорқынышты ойын: ойыншы кілттерді іздейді, ал монстр оны қуады; әр кілттен кейін қиындық артады (командалық жоба).</p>
+            <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> <span data-i18n="projects.exit.stack">Ойын әзірлеу</span></p>
+          </article>
+          <article class="card project-card reveal">
+            <h3>EduAccess</h3>
+            <p data-i18n="projects.eduaccess.text">Бір файлдық HTML платформа — интернетсіз білім беруге арналған (БҰҰ Тұрақты даму мақсаты 4: Сапалы білім).</p>
+            <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> HTML, CSS, JavaScript</p>
+          </article>
+        </div>
+        <div class="center">
+          <a class="btn btn-primary" href="https://github.com/KabylanbekBagdaulet" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub парақшамды көру</a>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="plans" id="plans" class="section">
+      <div class="container narrow">
+        <h2 data-i18n="plans.title">Жоспарлар</h2>
+        <p data-i18n="plans.text">Backend-әзірлеуші мамандығында өсуім, сервер жағындағы және толық стек жобаларын жасауды жалғастыруым, сондай-ақ стажировка мүмкіндіктерін іздеуім керек.</p>
+      </div>
+    </section>
+
+    <section data-section="contact" id="contact" class="section">
+      <div class="container narrow center">
+        <h2 data-i18n="contact.title">Байланыс</h2>
+        <p data-i18n="contact.text">Менмен байланысқыңыз келсе, GitHub парақшама жазыңыз.</p>
+        <a class="btn btn-primary" href="https://github.com/KabylanbekBagdaulet" target="_blank" rel="noopener noreferrer" data-i18n="contact.githubBtn">GitHub</a>
+      </div>
+    </section>
+
+    <section data-section="privacy" id="privacy" class="section section-alt">
+      <div class="container narrow">
+        <h2 data-i18n="privacy.title">Құпиялық</h2>
+        <p data-i18n="privacy.text">Бұл сайт cookie файлдарды, қадағалау және аналитика кодтарын қолданбайды. Тек таңдалған тіл мен тақырып браузердің localStorage сақталады. Жеке ақпарат осы бетте көрсетілгендермен шектеледі.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copyright">© 2026 Кабыланбек Бағдаулет</p>
+      <a href="#intro" class="to-top" data-i18n="footer.toTop">Жоғары</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
