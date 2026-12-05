@@ -37,30 +37,30 @@ var I18N = {
     },
     subjects: {
       title: "Пәндер",
-      lead: "Университетте оқып өткен және қазір оқитын пәндерім.",
-      networks: {
-        title: "Компьютерлік желілер",
-        text: "Желінің жұмыс істеу принциптерін, TCP/IP хаттамаларын және деректерді жіберу механизмдерін оқыдым."
-      },
-      oop: {
-        title: "Объектіге бағытталған программалау",
-        text: "Класс, мұрагерлік және полиморфизм сияқты принциптерді практикалық тапсырмаларда қолдандым."
-      },
-      web: {
-        title: "Web-әзірлеу",
-        text: "HTML, CSS және JavaScript негіздерін оқып, оларды өз жобаларыма қолданып көрдім."
-      },
+      lead: "Осы семестрде оқып жүрген пәндерім.",
       ml: {
         title: "Машиналық оқытуға кіріспе",
-        text: "Қарапайым модельдерді құруды және деректермен жұмыс істеуді бастапқы деңгейде меңгердім."
+        text: "Машиналық оқытудың негізгі әдістері, деректерді дайындау және модельдерді бағалау."
       },
-      se: {
-        title: "Бағдарламалық жасақтама инженериясы",
-        text: "Жобаны жоспарлау, код шолу және командамен бірге жұмыс істеу тәжірибесін алдым."
+      tools: {
+        title: "Бағдарламалық жасақтаманы әзірлеудің аспаптық құралдары",
+        text: "Нұсқаларды басқару, тестілеу және AI көмегімен әзірлеу сияқты бағдарламалау құралдары мен тәжірибелері."
+      },
+      isf: {
+        title: "Ақпараттық жүйелер негіздері",
+        text: "Ақпараттық жүйелердің құрамы, деректер және ұйымдардың оларды қалай қолданатыны."
+      },
+      biz: {
+        title: "Ақпараттық жүйелерге арналған бизнес негіздері",
+        text: "Ұйымның жұмыс істеуі, бизнес-процестер және IT-дің бизнес үшін құндылығы."
       },
       android: {
-        title: "Android әзірлеу",
-        text: "Kotlin тілінде мобильді қосымшалар жасауды және интерфейс құруды үйрендім."
+        title: "Android негізіндегі мобильді әзірлеу",
+        text: "Kotlin және Jetpack Compose арқылы Android қосымшаларын жасау."
+      },
+      unity: {
+        title: "Unity ойын қозғалтқышы I",
+        text: "Unity ойын қозғалтқышы мен C# тілінде ойындар жасау негіздері."
       }
     },
     activities: {
@@ -154,30 +154,30 @@ var I18N = {
     },
     subjects: {
       title: "Предметы",
-      lead: "Предметы, которые я изучил или изучаю в университете.",
-      networks: {
-        title: "Компьютерные сети",
-        text: "Изучил принципы работы сетей, протоколы TCP/IP и способы передачи данных."
-      },
-      oop: {
-        title: "Объектно-ориентированное программирование",
-        text: "На практике применял классы, наследование и полиморфизм при выполнении заданий."
-      },
-      web: {
-        title: "Веб-разработка",
-        text: "Освоил основы HTML, CSS и JavaScript и применяю их в собственных проектах."
-      },
+      lead: "Предметы, которые я изучаю в этом семестре.",
       ml: {
         title: "Введение в машинное обучение",
-        text: "На базовом уровне научился строить простые модели и работать с данными."
+        text: "Основные методы машинного обучения, подготовка данных и оценка моделей."
       },
-      se: {
-        title: "Программная инженерия",
-        text: "Получил опыт планирования проекта, ревью кода и работы в команде."
+      tools: {
+        title: "Инструментальные средства разработки программного обеспечения",
+        text: "Инструменты и практики разработки: контроль версий, тестирование и разработка с помощью AI."
+      },
+      isf: {
+        title: "Основы информационных систем",
+        text: "Из чего состоят информационные системы, как устроены данные и как организации их используют."
+      },
+      biz: {
+        title: "Основы бизнеса для информационных систем",
+        text: "Как работает организация, бизнес-процессы и ценность IT для бизнеса."
       },
       android: {
-        title: "Разработка под Android",
-        text: "Научился создавать мобильные приложения на Kotlin и проектировать интерфейсы."
+        title: "Мобильные разработки на базе Android",
+        text: "Создание Android-приложений на Kotlin и Jetpack Compose."
+      },
+      unity: {
+        title: "Игровой движок Unity I",
+        text: "Основы создания игр на движке Unity и языке C#."
       }
     },
     activities: {
@@ -271,30 +271,30 @@ var I18N = {
     },
     subjects: {
       title: "Subjects",
-      lead: "Courses I have completed or am currently taking at university.",
-      networks: {
-        title: "Computer Networks",
-        text: "Studied how networks work, TCP/IP protocols and the mechanisms used to move data between machines."
-      },
-      oop: {
-        title: "Object-Oriented Programming",
-        text: "Applied classes, inheritance and polymorphism in hands-on assignments."
-      },
-      web: {
-        title: "Web Development",
-        text: "Learned the basics of HTML, CSS and JavaScript and applied them in my own projects."
-      },
+      lead: "Courses I am taking this semester.",
       ml: {
         title: "Introduction to Machine Learning",
-        text: "Learned to build simple models and work with data at an introductory level."
+        text: "Core machine learning methods, data preparation and model evaluation."
       },
-      se: {
-        title: "Software Engineering",
-        text: "Gained experience in planning a project, reviewing code and working in a team."
+      tools: {
+        title: "Software Development Tools",
+        text: "Tools and practices for building software: version control, testing and AI-assisted development."
+      },
+      isf: {
+        title: "Fundamentals of Information Systems",
+        text: "What information systems are made of, how data is organised and how organisations use them."
+      },
+      biz: {
+        title: "Business Fundamentals for Information Systems",
+        text: "How organisations work, business processes and the value of IT for business."
       },
       android: {
-        title: "Android Development",
-        text: "Learned to build mobile apps in Kotlin and design their user interfaces."
+        title: "Android Mobile Development",
+        text: "Building Android apps with Kotlin and Jetpack Compose."
+      },
+      unity: {
+        title: "Unity Game Engine I",
+        text: "Basics of making games with the Unity engine and C#."
       }
     },
     activities: {
