@@ -1,0 +1,25 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant M as js/main.js
+    participant I as js/i18n.js (I18N)
+    participant S as localStorage
+
+    V->>B: Open https://24b032131.freedev.app
+    B->>I: Load I18N {kk, ru, en}
+    B->>M: Load main.js
+    M->>S: safeGet("portfolio-lang")
+    alt saved language exists
+        S-->>M: "ru"
+    else nothing saved or storage blocked
+        S-->>M: null -> default "kk"
+    end
+    M->>I: Read dictionary for language
+    M->>B: Set text of every [data-i18n], aria-label, alt
+    M->>B: Set html lang, document.title, meta description, aria-pressed
+
+    V->>B: Click button [data-testid=lang-en]
+    B->>M: click event (data-lang="en")
+    M->>I: Read I18N.en
+    M->>B: Replace texts, html lang="en", title, aria-pressed
+    M->>S: safeSet("portfolio-lang", "en")

@@ -1,0 +1,13 @@
+flowchart TD
+    ROOT["index.html - one page<br/>header: logo KB, navigation, KK / RU / EN, theme, menu"]
+    ROOT --> A["#intro<br/>data-section=intro"]
+    ROOT --> B["#education<br/>data-section=education"]
+    ROOT --> C["#subjects<br/>data-section=subjects"]
+    ROOT --> D["#activities<br/>data-section=activities"]
+    ROOT --> E["#projects<br/>data-section=projects"]
+    ROOT --> F["#plans<br/>data-section=plans"]
+    ROOT --> G["#contact<br/>data-section=contact"]
+    ROOT --> H["#privacy<br/>data-section=privacy"]
+    ROOT --> FT["footer: copyright, back to top"]
+    E --> GH(["GitHub profile - external"])
+    G --> GH

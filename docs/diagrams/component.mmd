@@ -1,0 +1,21 @@
+flowchart LR
+    subgraph Hosting["InfinityFree hosting - htdocs (HTTPS, system certificate)"]
+        HTML["index.html<br/>semantic structure<br/>8 sections with data-section"]
+        CSS["css/style.css<br/>CSS variables, light/dark theme,<br/>mobile-first media queries"]
+        I18N["js/i18n.js<br/>I18N = { kk, ru, en }<br/>all visible text"]
+        MAIN["js/main.js<br/>applyLanguage(), applyTheme(),<br/>mobile menu, active link, reveal"]
+        ASSETS["assets/favicon.svg"]
+    end
+    FONT["Google Fonts (HTTPS)<br/>Manrope"]
+    LS[("Browser localStorage<br/>portfolio-lang, portfolio-theme")]
+    GH["github.com/KabylanbekBagdaulet"]
+
+    HTML -->|link| CSS
+    HTML -->|script| I18N
+    HTML -->|script| MAIN
+    HTML -->|icon| ASSETS
+    HTML -->|stylesheet| FONT
+    MAIN -->|reads dictionary| I18N
+    MAIN -->|updates DOM of| HTML
+    MAIN <-->|safeGet / safeSet| LS
+    HTML -->|external links| GH
