@@ -1,1 +1,40 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the language between Kazakh, Russian and English from the header on every main page",high,1
+FR-02,FR,,"Switching language updates <html lang>, the page title and meta description, and the choice is remembered on the next visit",high,1
+FR-03,FR,,"Home section shows the owner's name, a one-line tagline and a short introduction",high,1
+FR-04,FR,,"Education section shows KBTU, the Information Systems major (3rd year) and the previous high school",high,1
+FR-05,FR,,Subjects section lists current university courses with course code and a short accurate description,high,2
+FR-06,FR,,Activities section shows hobbies and achievements,medium,1
+FR-07,FR,,"Projects section shows project cards with description and tech stack, and a link to the owner's GitHub",high,1
+FR-08,FR,,Plans section describes future study and career plans,medium,1
+FR-09,FR,,Contact section gives a professional contact (GitHub) and the site has a short privacy statement,high,1
+FR-10,FR,,Header navigation links to every section; on screens narrower than 768 px it collapses into a menu button,high,1
+FR-11,FR,,Visitor can switch between light and dark theme and the choice is remembered,low,1
+FR-12,FR,,The site is published on InfinityFree and opens through HTTPS at the free subdomain,high,2
+NFR-01,NFR,,Responsiveness: the layout works from 375 px to 1920 px wide with no horizontal scrolling at 375 px,high,1
+NFR-02,NFR,,"Accessibility: semantic HTML with one h1, alt text or aria-label on every image, visible keyboard focus, skip link, aria-pressed on language buttons, WCAG AA contrast, prefers-reduced-motion respected",high,1
+NFR-03,NFR,,Usability: any section is reachable in one click from the header and the language can be changed in one click without losing the current position,high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents or private photos; no cookies, analytics or tracking; only language and theme are stored in localStorage",high,1
+NFR-05,NFR,,"Security: HTTPS only, no http:// assets, no external scripts, no secrets or credentials in the repository or its history",high,2
+NFR-06,NFR,,Performance: static site without build step or npm dependencies; own files under 100 KB in total,medium,2
+NFR-07,NFR,,"Maintainability: all visible text is kept in js/i18n.js with the same keys for kk, ru and en; presentation in css/style.css; behaviour in js/main.js",medium,1
+NFR-08,NFR,,"Compatibility: works in current Chrome, Edge and Firefox on desktop and in Chrome on Android",medium,2
+NFR-09,NFR,,"Content accuracy: every statement is true and reviewed by the owner; translations are checked, not only machine-generated",high,2
+US-01,US,FR-01,As a Russian-speaking visitor I want to read the whole site in Russian so that I understand all content,high,1
+AC-01,AC,US-01,"Given the home page in any language, When I click RU, Then all visible text, the navigation and the page title are in Russian and <html lang> is ru",high,1
+AC-02,AC,US-01,"Given I selected RU, When I reload the page, Then the site opens in Russian again",medium,1
+US-02,US,FR-02,As a Kazakh-speaking visitor I want the site in correct Kazakh so that I can read it in my native language,high,1
+AC-03,AC,US-02,"Given a first visit with no saved choice, When the page loads, Then the content is in Kazakh and <html lang> is kk; When I click EN, Then the text is English and <html lang> is en",high,1
+US-03,US,FR-05,As a recruiter I want to see the student's education and current courses so that I can judge their background,high,1
+AC-04,AC,US-03,"Given the site in any language, When I open the Education and Subjects sections, Then I see KBTU, the major, the previous school and six courses with codes and descriptions in that language",high,2
+US-04,US,FR-07,As a recruiter I want to see the student's projects and code so that I can evaluate their skills,high,1
+AC-05,AC,US-04,"Given the Projects section, When I click View my GitHub, Then https://github.com/KabylanbekBagdaulet opens in a new tab",high,1
+US-05,US,FR-10,As a mobile visitor I want to navigate the site comfortably on my phone,high,1
+AC-06,AC,US-05,"Given a 375 px wide screen, When I tap the menu button and choose a section, Then the page scrolls to that section and the menu closes",high,1
+AC-07,AC,US-05,"Given a 375 px wide screen, When I scroll through the whole page in each language, Then there is no horizontal scrolling and the KK, RU and EN buttons stay visible",high,1
+US-06,US,FR-09,As a visitor I want to contact the student without seeing their private data,medium,1
+AC-08,AC,US-06,"Given the Contact and Privacy sections, When I read them, Then a GitHub link is the contact method, no phone, email or address is shown, and the privacy statement explains what is stored",medium,1
+US-07,US,FR-12,As a visitor I want to open the site securely from any device,high,2
+AC-09,AC,US-07,"Given the public URL, When I open https://24b032131.freedev.app on desktop and phone, Then the page loads over HTTPS without certificate warnings, broken links or missing files",high,2
+US-08,US,FR-10,As a keyboard user I want to use the site without a mouse,medium,2
+AC-10,AC,US-08,"Given the home page, When I press Tab, Then the skip link appears first and every link and button receives a visible focus outline and can be activated with Enter",medium,2
