@@ -1,4 +1,8 @@
-URL: https://
+URL: https://24b032131.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- InfinityFree bot protection: the first visit runs a JavaScript/cookie check and redirects to ?i=1; clients without JavaScript or cookies cannot load the page.
+- Without JavaScript the page is shown only in Kazakh (default language).
+- The chosen language is stored per browser in localStorage, not in the URL.
+- The Manrope font is loaded from Google Fonts; if it is unavailable, a system font is used.

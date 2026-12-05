@@ -1,0 +1,73 @@
+{
+ "AC-02": "ru",
+ "AC-04-kk": {
+  "cards": 6,
+  "codes": "CSCI3237 CSCI2208 INFT3107 INFT3106 INFT3135 CSCI1402",
+  "edu": [
+   "Қазақ-Британ техникалық университеті (KBTU)",
+   "Қойшыбек мектебі"
+  ]
+ },
+ "AC-04-ru": {
+  "cards": 6,
+  "codes": "CSCI3237 CSCI2208 INFT3107 INFT3106 INFT3135 CSCI1402",
+  "edu": [
+   "Казахстанско-Британский технический университет (КБТУ)",
+   "Школа имени Койшыбека"
+  ]
+ },
+ "AC-04-en": {
+  "cards": 6,
+  "codes": "CSCI3237 CSCI2208 INFT3107 INFT3106 INFT3135 CSCI1402",
+  "edu": [
+   "Kazakh-British Technical University (KBTU)",
+   "Koishybek school"
+  ]
+ },
+ "AC-05": {
+  "href": "https://github.com/KabylanbekBagdaulet",
+  "target": "_blank",
+  "rel": "noopener noreferrer"
+ },
+ "AC-05-popup": "https://github.com/KabylanbekBagdaulet",
+ "AC-08": {
+  "tel": 0,
+  "mail": 0,
+  "forms": 0,
+  "privacy": true,
+  "digits": false
+ },
+ "FR-11": [
+  "dark",
+  "dark"
+ ],
+ "AC-10-first": [
+  "skip-link",
+  "Skip to main content"
+ ],
+ "AC-10-focus": [
+  "KB|true",
+  "Home|true",
+  "Education|true",
+  "Subjects|true",
+  "Activities|true",
+  "Projects|true",
+  "Plans|true",
+  "Contact|true",
+  "lang-kk|true",
+  "lang-ru|true",
+  "lang-en|true",
+  "theme-toggle|true",
+  "My projects|true",
+  "GitHub|true"
+ ],
+ "AC-10-enter": "en",
+ "noJS": "Кабыланбек Бағдаулет | Пәндер",
+ "storageBlocked": [
+  "en",
+  []
+ ],
+ "404": 404,
+ "firefox": "n/a BrowserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/fi",
+ "webkit": "n/a BrowserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_"
+}

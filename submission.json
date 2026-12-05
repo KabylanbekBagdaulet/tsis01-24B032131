@@ -2,7 +2,7 @@
   "student_id": "24B032131",
   "full_name": "Kabylanbek Bagdaulet",
   "group": "Tue, 13 - 16",
-  "site_url": "https://",
+  "site_url": "https://24b032131.freedev.app",
   "repo_url": "https://github.com/KabylanbekBagdaulet/tsis01-24B032131",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "InfinityFree bot protection: the first visit runs a JavaScript/cookie check and redirects to ?i=1; clients without JavaScript or cookies cannot load the page",
+    "Without JavaScript the page is shown only in Kazakh (default language)",
+    "The language is stored per browser in localStorage, not in the URL",
+    "Manrope font is loaded from Google Fonts (external request); system font is used if it is unavailable"
+  ]
 }

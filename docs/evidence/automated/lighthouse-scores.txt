@@ -1,0 +1,5 @@
+Lighthouse 13.7.0, mobile, local copy of src/ served on localhost, 2026-12-05
+performance: 99
+accessibility: 100
+best-practices: 100
+seo: 100
