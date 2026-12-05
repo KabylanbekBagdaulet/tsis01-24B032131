@@ -13,7 +13,7 @@ var I18N = {
       intro: "Басты",
       education: "Білім",
       subjects: "Пәндер",
-      activities: "Серіктестік",
+      activities: "Хоббилер",
       projects: "Жобалар",
       plans: "Жоспарлар",
       contact: "Байланыс"
@@ -33,7 +33,7 @@ var I18N = {
       kbtuText: "Қазіргі таңда Алматы қаласында Ақпараттық жүйелер мамандығында оқимын.",
       schoolTitle: "Қойшыбек мектебі",
       schoolMeta: "Алматы, Қазақстан",
-      schoolText: "Мектепте жаратылыстану және математика бағытына негіз болған білім алдым."
+      schoolText: "Орта білімді осы мектепте алдым."
     },
     subjects: {
       title: "Пәндер",
@@ -64,10 +64,10 @@ var I18N = {
       }
     },
     activities: {
-      title: "Серіктестік және жетістіктер",
-      hobbiesTitle: "Серіктестік",
+      title: "Хоббилер мен жетістіктер",
+      hobbiesTitle: "Хоббилер",
       hobbyVolleyball: "Волейбол",
-      hobbyVolleyballText: "Команда құрамында ойнаймын және бірге жұмыс істеуге үнемі үйренемін.",
+      hobbyVolleyballText: "Волейбол ойнағанды ұнатамын: ол командамен бірге әрекет етуге үйретеді.",
       hobbyFootball: "Футбол",
       hobbyFootballText: "Ашық ауада уақыт өткізіп, белсенді өмір салтын ұстанамын.",
       hobbyChess: "Шахмат",
@@ -150,7 +150,7 @@ var I18N = {
       kbtuText: "Сейчас учусь в Алматы по специальности «Информационные системы».",
       schoolTitle: "Школа имени Койшыбека",
       schoolMeta: "Алматы, Казахстан",
-      schoolText: "Получил здесь школьное образование с сильным вниманием к точным наукам."
+      schoolText: "Здесь я получил среднее образование."
     },
     subjects: {
       title: "Предметы",
@@ -184,7 +184,7 @@ var I18N = {
       title: "Увлечения и достижения",
       hobbiesTitle: "Увлечения",
       hobbyVolleyball: "Волейбол",
-      hobbyVolleyballText: "Играю в команде и постоянно учусь слаженной работе с партнёрами.",
+      hobbyVolleyballText: "Люблю играть в волейбол: это игра, которая учит действовать вместе с командой.",
       hobbyFootball: "Футбол",
       hobbyFootballText: "Провожу время на свежем воздухе и стараюсь вести активный образ жизни.",
       hobbyChess: "Шахматы",
@@ -267,7 +267,7 @@ var I18N = {
       kbtuText: "Currently studying Information Systems in Almaty.",
       schoolTitle: "Koishybek school",
       schoolMeta: "Almaty, Kazakhstan",
-      schoolText: "Completed my school education here, with a strong grounding in mathematics and science."
+      schoolText: "I completed my secondary education here."
     },
     subjects: {
       title: "Subjects",
@@ -301,7 +301,7 @@ var I18N = {
       title: "Activities and achievements",
       hobbiesTitle: "Hobbies",
       hobbyVolleyball: "Volleyball",
-      hobbyVolleyballText: "I play in a team and keep learning how to work well with others on the court.",
+      hobbyVolleyballText: "I enjoy playing volleyball: it is a game that teaches you to act together as a team.",
       hobbyFootball: "Football",
       hobbyFootballText: "I enjoy spending time outdoors and staying active.",
       hobbyChess: "Chess",
