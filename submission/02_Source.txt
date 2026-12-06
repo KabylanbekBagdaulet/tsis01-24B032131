@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/KabylanbekBagdaulet/tsis01-24B032131
+Vibe platform project: none (Bolt.new project has no public share link; Bolt's own publishing failed, see ai/exchange-02.md. The first output is saved in docs/evidence/first-output/)
