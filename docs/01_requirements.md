@@ -98,4 +98,4 @@ Changes made after reviewing iteration 1:
 - Kept `package.json`, `package-lock.json` and `.bolt/` out of `src/`.
 - Uploaded the release to InfinityFree; HTTPS is covered by the system-wide certificate for free subdomains.
 
-Changes after the teacher supervision checkpoints are recorded in [`08_checkpoints.md`](08_checkpoints.md).
+No supervision checkpoint with the teacher was held for this project (see [`08_checkpoints.md`](08_checkpoints.md)). The changes above came from my own checks, testing and the agentic review.

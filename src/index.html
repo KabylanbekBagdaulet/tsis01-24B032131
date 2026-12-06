@@ -9,6 +9,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Apply the saved or system theme before the page is painted (avoids a light flash). */
+    (function () {
+      var t = null;
+      try { t = window.localStorage.getItem("portfolio-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -16,14 +27,14 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#intro" aria-label="Kabylanbek Bagdaulet">
+      <a class="logo" href="#intro" data-i18n-aria="aria.logo" aria-label="KB — Кабыланбек Бағдаулет, басты бетке">
         <svg class="logo-mark" viewBox="0 0 48 48" width="40" height="40" role="img" aria-hidden="true" focusable="false">
           <rect x="1" y="1" width="46" height="46" rx="12" fill="var(--accent)" />
           <text x="24" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff" font-family="Manrope, sans-serif">KB</text>
         </svg>
       </a>
 
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <nav class="site-nav" id="site-nav" data-i18n-aria="aria.nav" aria-label="Негізгі навигация">
         <ul class="nav-list">
           <li><a href="#intro" data-i18n="nav.intro">Басты</a></li>
           <li><a href="#education" data-i18n="nav.education">Білім</a></li>
@@ -36,7 +47,7 @@
       </nav>
 
       <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Language">
+        <div class="lang-switch" role="group" data-i18n-aria="aria.lang" aria-label="Тілді таңдау">
           <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="true">KK</button>
           <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
           <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="false">EN</button>
@@ -50,7 +61,7 @@
             <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
           </svg>
         </button>
-        <button type="button" class="menu-toggle" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="aria.menu" aria-label="Мәзір">
+        <button type="button" class="menu-toggle" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="aria.menu" aria-label="Мәзірді ашу немесе жабу">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
             <path class="bar-open" d="M4 7h16M4 12h16M4 17h16"/>
             <path class="bar-close" d="M6 6l12 12M18 6L6 18"/>
@@ -64,17 +75,17 @@
     <section data-section="intro" id="intro" class="section intro">
       <div class="container intro-grid">
         <div class="intro-text reveal">
-          <p class="eyebrow" data-i18n="intro.eyebrow">Сәлеметсіз бе</p>
+          <p class="eyebrow" data-i18n="intro.eyebrow">Сәлеметсіз бе,</p>
           <h1 data-i18n="intro.name">Кабыланбек Бағдаулет</h1>
           <p class="tagline" data-i18n="intro.tagline">Ақпараттық жүйелер студені, болашақ backend-әзірлеуші</p>
-          <p data-i18n="intro.about">Мен Қазақстандағы KBTU-де Ақпараттық жүйелер мамандығын оқимын. Оқу үстінде сервер жағындағы әзірлеуге және web пен мобильді қосымшаларға назар аударамын. Бос уақытымда волейбол, футбол және шахмат ойнаймын.</p>
+          <p data-i18n="intro.about">Мен KBTU-де Ақпараттық жүйелер мамандығының 3-курсында оқимын. Оқу үстінде сервер жағындағы әзірлеуге назар аударамын және web пен мобильді қосымшалар жасағанды ұнатамын. Бос уақытымда волейбол, футбол және шахматпен айналысамын.</p>
           <div class="intro-actions">
             <a class="btn btn-primary" href="#projects" data-i18n="intro.ctaProjects">Жобаларым</a>
             <a class="btn btn-ghost" href="https://github.com/KabylanbekBagdaulet" target="_blank" rel="noopener noreferrer" data-i18n="intro.ctaGithub">GitHub</a>
           </div>
         </div>
-        <div class="intro-avatar reveal" aria-hidden="false">
-          <svg viewBox="0 0 200 200" width="180" height="180" role="img" data-i18n-alt="alt.avatar" aria-label="KB атауы бар аватар" focusable="false">
+        <div class="intro-avatar reveal">
+          <svg viewBox="0 0 200 200" width="180" height="180" role="img" data-i18n-aria="alt.avatar" aria-label="KB деген инициалдары бар аватар" focusable="false">
             <circle cx="100" cy="100" r="98" fill="var(--accent-soft)"/>
             <circle cx="100" cy="100" r="78" fill="var(--accent)"/>
             <text x="100" y="118" text-anchor="middle" font-size="56" font-weight="800" fill="#ffffff" font-family="Manrope, sans-serif">KB</text>
@@ -160,12 +171,12 @@
           <article class="card icon-card reveal">
             <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" transform="rotate(45 12 12)"/><path d="M2 12h20" transform="rotate(45 12 12)"/></svg>
             <h4 data-i18n="activities.hobbyFootball">Футбол</h4>
-            <p data-i18n="activities.hobbyFootballText">Алаңда уақыт өткізіп, белсенді өмір салтын ұстанамын.</p>
+            <p data-i18n="activities.hobbyFootballText">Ашық ауада уақыт өткізіп, белсенді өмір салтын ұстанамын.</p>
           </article>
           <article class="card icon-card reveal">
             <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M6 20l2-12h8l2 12"/><path d="M9 8V4M15 8V4"/><circle cx="9" cy="4" r="1"/><circle cx="15" cy="4" r="1"/><circle cx="12" cy="8" r="1"/></svg>
             <h4 data-i18n="activities.hobbyChess">Шахмат</h4>
-            <p data-i18n="activities.hobbyChessText">Стратегиялық ойлау мен шешім қабылдау жаттығуы үшін ойнаймын.</p>
+            <p data-i18n="activities.hobbyChessText">Стратегиялық ойлау мен шешім қабылдауды жаттығу үшін ойнаймын.</p>
           </article>
         </div>
 
@@ -188,7 +199,7 @@
     <section data-section="projects" id="projects" class="section section-alt">
       <div class="container">
         <h2 data-i18n="projects.title">Жобалар</h2>
-        <p class="section-lead" data-i18n="projects.lead">Оқу және бос уақыт жобаларым.</p>
+        <p class="section-lead" data-i18n="projects.lead">Оқу кезіндегі және бос уақытта жасаған жобаларым.</p>
         <div class="card-grid">
           <article class="card project-card reveal">
             <h3>QuickHabit</h3>
@@ -197,7 +208,7 @@
           </article>
           <article class="card project-card reveal">
             <h3>DateApp</h3>
-            <p data-i18n="projects.dateapp.text">Frontend Angular және backend Django арқылы жасалған web-қосымша (командалық жоба).</p>
+            <p data-i18n="projects.dateapp.text">Frontend Angular, backend Django арқылы жасалған web-қосымша (командалық жоба).</p>
             <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> Angular, Django</p>
           </article>
           <article class="card project-card reveal">
@@ -207,12 +218,12 @@
           </article>
           <article class="card project-card reveal">
             <h3>Exit</h3>
-            <p data-i18n="projects.exit.text">Бірінші жақтық қорқынышты ойын: ойыншы кілттерді іздейді, ал монстр оны қуады; әр кілттен кейін қиындық артады (командалық жоба).</p>
+            <p data-i18n="projects.exit.text">Бірінші жақ ойыны: ойыншы кілттерді іздейді, монстр оны қуады; әр кілттен кейін қиындық артады (командалық жоба).</p>
             <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> <span data-i18n="projects.exit.stack">Ойын әзірлеу</span></p>
           </article>
           <article class="card project-card reveal">
             <h3>EduAccess</h3>
-            <p data-i18n="projects.eduaccess.text">Бір файлдық HTML платформа — интернетсіз білім беруге арналған (БҰҰ Тұрақты даму мақсаты 4: Сапалы білім).</p>
+            <p data-i18n="projects.eduaccess.text">Бір файлдық HTML платформа — интернетсіз білім алуға арналған (БҰҰ Тұрақты даму мақсаты 4: Сапалы білім).</p>
             <p class="stack"><span data-i18n="projects.stack">Технологиялар:</span> HTML, CSS, JavaScript</p>
           </article>
         </div>
@@ -225,7 +236,7 @@
     <section data-section="plans" id="plans" class="section">
       <div class="container narrow">
         <h2 data-i18n="plans.title">Жоспарлар</h2>
-        <p data-i18n="plans.text">Backend-әзірлеуші мамандығында өсуім, сервер жағындағы және толық стек жобаларын жасауды жалғастыруым, сондай-ақ стажировка мүмкіндіктерін іздеуім керек.</p>
+        <p data-i18n="plans.text">Backend-әзірлеуші ретінде өсіп, серверлік және толық стек жобаларын жасауды жалғастырғым келеді. Сондай-ақ стажировка мүмкіндіктерін іздеймін.</p>
       </div>
     </section>
 
@@ -240,7 +251,7 @@
     <section data-section="privacy" id="privacy" class="section section-alt">
       <div class="container narrow">
         <h2 data-i18n="privacy.title">Құпиялық</h2>
-        <p data-i18n="privacy.text">Бұл сайт cookie файлдарды, қадағалау және аналитика кодтарын қолданбайды. Тек таңдалған тіл мен тақырып браузердің localStorage сақталады. Жеке ақпарат осы бетте көрсетілгендермен шектеледі.</p>
+        <p data-i18n="privacy.text">Бұл сайт cookie файлдарды, қадағалау және аналитика кодтарын қолданбайды. Тек таңдалған тіл мен тақырып браузердің localStorage жадында сақталады. Жеке ақпарат осы бетте көрсетілгендермен шектеледі. Қаріп Google Fonts қызметінен жүктеледі, сондықтан Google сіздің IP мекенжайыңызды көре алады.</p>
       </div>
     </section>
   </main>
@@ -248,7 +259,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p data-i18n="footer.copyright">© 2026 Кабыланбек Бағдаулет</p>
-      <a href="#intro" class="to-top" data-i18n="footer.toTop">Жоғары</a>
+      <div class="footer-links">
+        <a href="#privacy" class="to-top" data-i18n="footer.privacy">Құпиялық</a>
+        <a href="#intro" class="to-top" data-i18n="footer.toTop">Жоғары</a>
+      </div>
     </div>
   </footer>
 

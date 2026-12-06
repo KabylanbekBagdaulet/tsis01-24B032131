@@ -64,7 +64,7 @@ Evidence: M-01 `evidence/deployed-mobile-kk.jpg`, `-ru.jpg`, `-en.jpg`, `evidenc
 | D-04 | Code review of Bolt output | `og:image` and `twitter:image` loaded from `https://bolt.new/static/...` | Medium: third-party dependency, wrong preview image | Meta tags removed | T-09, T-13 |
 | D-05 | Code review of Bolt output | Static `aria-label="Т theme change"` (garbled) | Low | Replaced with "Тақырыпты ауыстыру" | T-10 |
 | D-06 | Owner review | Subjects were a generic list, not my real courses | Medium: inaccurate | Replaced with 6 timetable courses with codes | T-04 |
-| D-07 | Lighthouse (T-11) | Logo link's `aria-label` ("Kabylanbek Bagdaulet") does not include the visible text "KB" | Low | See [`05_ai_review.md`](05_ai_review.md) | — |
+| D-07 | Lighthouse (T-11) | Logo link's `aria-label` ("Kabylanbek Bagdaulet") does not include the visible text "KB" | Low | Label changed to "KB — Kabylanbek Bagdaulet…" in 3 languages (R-03 in [`05_ai_review.md`](05_ai_review.md)) | Lighthouse after review: audit passes |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 

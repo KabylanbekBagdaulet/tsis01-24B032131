@@ -591,3 +591,9 @@ button:focus-visible {
   letter-spacing: 0.04em;
   color: var(--accent);
 }
+
+/* footer links: privacy and back to top */
+.footer-links {
+  display: flex;
+  gap: 1.25rem;
+}

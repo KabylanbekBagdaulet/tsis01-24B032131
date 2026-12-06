@@ -61,7 +61,6 @@
       var value = getByPath(dict, el.getAttribute("data-i18n-alt"));
       if (typeof value === "string") {
         el.setAttribute("alt", value);
-        el.setAttribute("aria-label", value);
       }
     });
 

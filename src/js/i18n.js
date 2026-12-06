@@ -7,6 +7,9 @@ var I18N = {
     metaDescription: "Ақпараттық жүйелер студені Кабыланбек Бағдаулеттің портфолиосы: жобалар, білім және байланыс.",
     skipLink: "Негізгі мазмұнға өту",
     "aria.themeToggle": "Тақырыпты ауыстыру",
+    "aria.nav": "Негізгі навигация",
+    "aria.lang": "Тілді таңдау",
+    "aria.logo": "KB — Кабыланбек Бағдаулет, басты бетке",
     "aria.menu": "Мәзірді ашу немесе жабу",
     "alt.avatar": "KB деген инициалдары бар аватар",
     nav: {
@@ -111,11 +114,12 @@ var I18N = {
     },
     privacy: {
       title: "Құпиялық",
-      text: "Бұл сайт cookie файлдарды, қадағалау және аналитика кодтарын қолданбайды. Тек таңдалған тіл мен тақырып браузердің localStorage жадында сақталады. Жеке ақпарат осы бетте көрсетілгендермен шектеледі."
+      text: "Бұл сайт cookie файлдарды, қадағалау және аналитика кодтарын қолданбайды. Тек таңдалған тіл мен тақырып браузердің localStorage жадында сақталады. Жеке ақпарат осы бетте көрсетілгендермен шектеледі. Қаріп Google Fonts қызметінен жүктеледі, сондықтан Google сіздің IP мекенжайыңызды көре алады."
     },
     footer: {
       copyright: "© 2026 Кабыланбек Бағдаулет",
-      toTop: "Жоғары"
+      toTop: "Жоғары",
+      privacy: "Құпиялық"
     }
   },
 
@@ -124,6 +128,9 @@ var I18N = {
     metaDescription: "Портфолио Кабыланбека Багдаулета, студента специальности «Информационные системы»: проекты, образование и контакты.",
     skipLink: "Перейти к основному содержанию",
     "aria.themeToggle": "Переключить тему",
+    "aria.nav": "Основная навигация",
+    "aria.lang": "Выбор языка",
+    "aria.logo": "KB — Кабыланбек Багдаулет, на главную",
     "aria.menu": "Открыть или закрыть меню",
     "alt.avatar": "Аватар с инициалами KB",
     nav: {
@@ -228,11 +235,12 @@ var I18N = {
     },
     privacy: {
       title: "Конфиденциальность",
-      text: "Этот сайт не использует cookies, отслеживание и аналитику. В браузере сохраняются только выбранный язык и тема. Персональные данные ограничены той информацией, которая показана на этой странице."
+      text: "Этот сайт не использует cookies, отслеживание и аналитику. В браузере сохраняются только выбранный язык и тема. Персональные данные ограничены той информацией, которая показана на этой странице. Шрифт загружается с Google Fonts, поэтому Google может видеть ваш IP-адрес."
     },
     footer: {
       copyright: "© 2026 Кабыланбек Багдаулет",
-      toTop: "Наверх"
+      toTop: "Наверх",
+      privacy: "Конфиденциальность"
     }
   },
 
@@ -241,6 +249,9 @@ var I18N = {
     metaDescription: "Portfolio of Kabylanbek Bagdaulet, an Information Systems student at KBTU: projects, education and contacts.",
     skipLink: "Skip to main content",
     "aria.themeToggle": "Toggle color theme",
+    "aria.nav": "Main navigation",
+    "aria.lang": "Choose language",
+    "aria.logo": "KB — Kabylanbek Bagdaulet, go to top",
     "aria.menu": "Open or close menu",
     "alt.avatar": "Avatar with the initials KB",
     nav: {
@@ -345,11 +356,12 @@ var I18N = {
     },
     privacy: {
       title: "Privacy",
-      text: "This site uses no cookies, no tracking and no analytics. Only the chosen language and theme are saved in your browser's localStorage. Personal information is limited to what is shown on this page."
+      text: "This site uses no cookies, no tracking and no analytics. Only the chosen language and theme are saved in your browser's localStorage. Personal information is limited to what is shown on this page. The font is loaded from Google Fonts, so Google can see your IP address."
     },
     footer: {
       copyright: "© 2026 Kabylanbek Bagdaulet",
-      toTop: "Back to top"
+      toTop: "Back to top",
+      privacy: "Privacy"
     }
   }
 };

@@ -25,6 +25,7 @@ The `.app` top-level domain is on the browsers' HSTS preload list, so browsers a
 
 - **2026-12-05:** subdomain created and files uploaded through the InfinityFree File Manager (**Upload & Extract** of a zip with the contents of `src/`).
 - **2026-12-05, about 19:15 (UTC+5):** the site first opened publicly. It took about 30 minutes after the upload because the new domain had to propagate through DNS.
+- **2026-12-05, about 20:10 (UTC+5):** re-deployed after the agentic review (`05_ai_review.md`): `index.html`, `css/style.css`, `js/i18n.js` and `js/main.js` replaced through **Upload & Extract**. Re-checked on the hosted site: translated `aria-label`s ("Основная навигация" / "Main navigation" / "Негізгі навигация"), footer link Privacy in 3 languages, Google Fonts sentence in the privacy text, 8 sections, HTTPS, no horizontal scroll at 375 px, no console errors.
 
 ## Screenshots
 
@@ -70,5 +71,5 @@ The full test list is in [`04_testing.md`](04_testing.md) and [`tests.csv`](test
 - **DNS delay:** a new subdomain can take up to 72 hours to be reachable everywhere. Here it took about 30 minutes.
 - **No custom certificate:** free subdomains cannot install their own SSL certificate; the shared system certificate is used.
 - **Free plan limits:** daily hits and CPU limits, no SLA. The site is static and small (about 55 KB of own files), so it is well inside the limits.
-- **Leftover file:** `htdocs/index2.html` from InfinityFree is still on the server. It is not linked, and `index.html` is served first.
+- **Browser cache after updates:** right after the re-deploy, Chrome still used the old cached `js/i18n.js` and `js/main.js` with the new `index.html`, until a hard reload (Ctrl+Shift+R). Returning visitors may need to reload once after an update. A version query in the asset URLs (e.g. `js/main.js?v=2`) would fix this; noted as a next improvement.
 - **Deploying updates:** files are uploaded by hand in the File Manager. After every change in `src/` the same files must be uploaded again, so the site and the tagged commit stay identical.
